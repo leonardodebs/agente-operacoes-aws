@@ -1,11 +1,11 @@
-# Deploy - roda no merge para main. Usa OIDC (sem credenciais armazenadas).
+# Deploy - roda manualmente (Actions > deploy > Run workflow). Usa OIDC (sem
+# credenciais armazenadas). Para voltar a rodar a cada push na main, configure o
+# secret AWS_DEPLOY_ROLE_ARN e devolva o gatilho push abaixo.
 # A action configure-aws-credentials troca o token OIDC do GitHub por
 # credenciais temporarias via STS, assumindo a role github-actions-deploy.
 name: deploy
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # `id-token: write` e o que habilita o fluxo OIDC.
