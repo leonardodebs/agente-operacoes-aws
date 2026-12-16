@@ -6,6 +6,9 @@ name: ci
 on:
   pull_request:
     branches: [main]
+  # Roda tambem na main para o badge de CI do README refletir o estado atual.
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
