@@ -3,7 +3,7 @@
 ### InfraBot · `agente-operacoes-aws`
 
 [![CI](https://github.com/leonardodebs/agente-operacoes-aws/actions/workflows/ci.yml/badge.svg)](https://github.com/leonardodebs/agente-operacoes-aws/actions/workflows/ci.yml)
-[![Deploy](https://github.com/leonardodebs/agente-operacoes-aws/actions/workflows/deploy.yml/badge.svg)](https://github.com/leonardodebs/agente-operacoes-aws/actions/workflows/deploy.yml)
+[![Deploy](https://img.shields.io/badge/deploy-manual%20%28OIDC%29-2088FF?logo=githubactions&logoColor=white)](.github/workflows/deploy.yml)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Terraform](https://img.shields.io/badge/Terraform-%3E%3D1.5-7B42BC?logo=terraform&logoColor=white)](https://www.terraform.io/)
 [![AWS](https://img.shields.io/badge/AWS-Bedrock%20%7C%20Lambda-FF9900?logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/bedrock/)
